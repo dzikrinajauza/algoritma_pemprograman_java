@@ -72,7 +72,7 @@ Total Penghasilan : Rp. 6,900,000
 ```
 
 ## Link YouTube Live Coding
-[Live Coding Tugas 3](httpswww.youtube.comwatchv=jI3uEVDDxrs&t=296s)
+[Live Coding Tugas 3](https://youtu.be/jI3uEVDDxrs?si=l87Za6e3pgBFtUz-)
 
 ## Yang saya pelajari
 
