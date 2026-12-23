@@ -71,6 +71,9 @@ Gaji Lembur       : Rp. 1,900,000
 Total Penghasilan : Rp. 6,900,000
 ```
 
+## Link YouTube Live Coding
+[Live Coding Tugas 3](https://youtu.be/jI3uEVDDxrs?si=l87Za6e3pgBFtUz-)
+
 ## Yang saya pelajari
 
 - Menerjemahkan soal menjadi flowchart dan pseudocode sebelum menulis kode
